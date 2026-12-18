@@ -1,0 +1,16 @@
+name = "Nova"
+repository = "https://github.com/bigduu/Nova"
+description = "MCP server for desktop automation on macOS and Windows. Gives an MCP client access to native accessibility controls, screenshots, OCR, mouse and keyboard input."
+category = "development"
+binaries = ["nova"]
+alternatives_to = [
+  { name = "skydive", relation = "partial", notes = "Provides desktop controls to your MCP client. You supply the agent and model and grant desktop permissions." },
+]
+
+[install.macos]
+type = "tar.gz"
+asset_pattern = "nova-v*-universal-apple-darwin.tar.gz"
+
+[install.windows]
+type = "zip"
+asset_pattern = "nova-v*-pc-windows-msvc.zip"
