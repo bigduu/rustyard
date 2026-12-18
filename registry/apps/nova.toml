@@ -4,7 +4,7 @@ description = "MCP server for desktop automation on macOS and Windows. Gives an 
 category = "development"
 binaries = ["nova"]
 alternatives_to = [
-  { name = "skydive", relation = "partial", notes = "Provides desktop controls to your MCP client. You supply the agent and model and grant desktop permissions." },
+  { name = "skydive", relation = "partial", notes = "Nova requires an MCP client and a model to act on your requests. It cannot work as a standalone agent. You grant permission for desktop controls, screenshots and input." },
 ]
 
 [install.macos]
@@ -13,4 +13,5 @@ asset_pattern = "nova-v*-universal-apple-darwin.tar.gz"
 
 [install.windows]
 type = "zip"
-asset_pattern = "nova-v*-pc-windows-msvc.zip"
+asset_pattern = "nova-v*-x86_64-pc-windows-msvc.zip"
+arches = ["x86_64"]
