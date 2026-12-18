@@ -4,7 +4,7 @@ description = "Desktop AI agent for project folders. Review file changes and com
 category = "productivity"
 gui = true
 alternatives_to = [
-  { name = "claude-code", relation = "partial", notes = "Works with project files and runs commands through a desktop chat. It uses your configured provider and does not run Claude Code CLI scripts." },
+  { name = "claude-code", relation = "partial", notes = "Works with project files and runs commands through a desktop chat. It uses your configured provider and does not run Claude Code CLI scripts. Rustyard checks only the installer. On first launch, Bodhi downloads components from the Bamboo and Lotus Next releases. Rustyard does not check those downloads." },
 ]
 
 [install.macos]
@@ -14,7 +14,8 @@ arches = ["aarch64"]
 
 [install.windows]
 type = "exe"
-asset_pattern = "Bodhi.AI_*-setup.exe"
+asset_pattern = "Bodhi.AI_*_x64-setup.exe"
+arches = ["x86_64"]
 
 [install.linux]
 type = "appimage"
